@@ -1,12 +1,12 @@
 {
   "environment": "TESTE",
-  "checked_at": "2026-12-07T22:37:46Z",
+  "checked_at": "2026-12-08T21:13:14Z",
   "collector": "monitorar_sistemas.py",
   "monitoring_version": "2.1",
   "scheduler_status": "EXECUCAO_AGENDADA_CONFIRMADA",
   "frequency_target_seconds": 1800,
   "schedule_target": "A cada 30 minutos, de segunda a sexta-feira (cron UTC 09:00–22:30; aproximadamente 06:00–19:30 em Brasília)",
-  "last_run_duration_ms": 40510,
+  "last_run_duration_ms": 42063,
   "disclaimer": "Verifica DNS, TLS, HTTP, conteúdo básico, latência, páginas públicas de entrada e comunicados públicos. Não envia credenciais, não autentica e não executa transações. HTTP 200 ou tela de login acessível não comprovam funcionamento interno.",
   "notices_source": {
     "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados",
@@ -26,7 +26,7 @@
         "tesouro"
       ],
       "http_status": 200,
-      "latency_ms": 786,
+      "latency_ms": 888,
       "latency_status": "NORMAL",
       "final_url": "https://siafi.tesouro.gov.br/",
       "content_type": "text/html",
@@ -41,7 +41,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 123,
+        "days_remaining": 122,
         "expires_at": "2027-04-10T13:28:25Z"
       },
       "status": "ACESSIVEL",
@@ -55,13 +55,13 @@
         "since": null,
         "duration_seconds": 0
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 1183,
+        "latency_ms": 1123,
         "latency_status": "NORMAL",
         "url": "https://siafi.tesouro.gov.br/senha/public/pages/security/login.jsf",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -91,7 +91,7 @@
         "compras"
       ],
       "http_status": 200,
-      "latency_ms": 3739,
+      "latency_ms": 4153,
       "latency_status": "LENTA",
       "final_url": "https://contratos.comprasnet.gov.br/login",
       "content_type": "text/html; charset=UTF-8",
@@ -106,7 +106,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 54,
+        "days_remaining": 53,
         "expires_at": "2027-01-31T05:11:13Z"
       },
       "status": "ACESSIVEL",
@@ -118,15 +118,15 @@
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
         "since": "2026-10-31T14:20:20Z",
-        "duration_seconds": 3226646
+        "duration_seconds": 3307974
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 3739,
+        "latency_ms": 4153,
         "latency_status": "LENTA",
         "url": "https://contratos.comprasnet.gov.br/login",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -189,7 +189,7 @@
         "governo federal"
       ],
       "http_status": 200,
-      "latency_ms": 1336,
+      "latency_ms": 1282,
       "latency_status": "NORMAL",
       "final_url": "https://www.gov.br/compras/pt-br",
       "content_type": "text/html;charset=utf-8",
@@ -205,7 +205,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 40,
+        "days_remaining": 39,
         "expires_at": "2027-01-17T13:46:23Z"
       },
       "status": "ACESSIVEL",
@@ -219,13 +219,13 @@
         "since": null,
         "duration_seconds": 0
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 835,
+        "latency_ms": 1309,
         "latency_status": "NORMAL",
         "url": "https://comprasnet.gov.br/seguro/loginPortalEstrangeiro.asp",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -288,7 +288,7 @@
         "fornecedores"
       ],
       "http_status": 200,
-      "latency_ms": 956,
+      "latency_ms": 1105,
       "latency_status": "NORMAL",
       "final_url": "https://www.gov.br/compras/pt-br/sistemas/conheca-o-compras/sicaf-digital",
       "content_type": "text/html;charset=utf-8",
@@ -304,7 +304,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 40,
+        "days_remaining": 39,
         "expires_at": "2027-01-17T13:46:23Z"
       },
       "status": "ACESSIVEL",
@@ -318,13 +318,13 @@
         "since": null,
         "duration_seconds": 0
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 932,
+        "latency_ms": 1172,
         "latency_status": "NORMAL",
         "url": "https://www3.comprasnet.gov.br/",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -379,13 +379,13 @@
         "governo"
       ],
       "http_status": 200,
-      "latency_ms": 1539,
+      "latency_ms": 1478,
       "latency_status": "NORMAL",
       "final_url": "https://www.gov.br/pt-br",
       "content_type": "text/html;charset=utf-8",
       "page_title": "GOV.BR",
       "content_status": "CONTEUDO_PRESENTE",
-      "body_bytes_checked": 140752,
+      "body_bytes_checked": 140485,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -395,7 +395,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 40,
+        "days_remaining": 39,
         "expires_at": "2027-01-17T13:46:23Z"
       },
       "status": "ACESSIVEL",
@@ -409,13 +409,13 @@
         "since": null,
         "duration_seconds": 0
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 3246,
+        "latency_ms": 3843,
         "latency_status": "LENTA",
         "url": "https://sso.acesso.gov.br/login",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -445,7 +445,7 @@
         "pgfn"
       ],
       "http_status": 200,
-      "latency_ms": 1949,
+      "latency_ms": 1176,
       "latency_status": "NORMAL",
       "final_url": "https://cadin.pgfn.gov.br/#/home",
       "content_type": "text/html",
@@ -465,7 +465,7 @@
       },
       "tls": {
         "status": "VALIDO",
-        "days_remaining": 80,
+        "days_remaining": 79,
         "expires_at": "2027-02-26T21:04:01Z"
       },
       "status": "ACESSIVEL",
@@ -479,13 +479,13 @@
         "since": null,
         "duration_seconds": 0
       },
-      "checked_at": "2026-12-07T22:37:46Z",
+      "checked_at": "2026-12-08T21:13:14Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
         "status": "ENTRADA_PUBLICA_ACESSIVEL",
         "http_status": 200,
-        "latency_ms": 882,
+        "latency_ms": 1196,
         "latency_status": "NORMAL",
         "url": "https://cadin.pgfn.gov.br/",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
@@ -505,16 +505,6 @@
     }
   ],
   "history": [
-    {
-      "checked_at": "2026-11-12T09:53:52Z",
-      "duration_ms": 38722,
-      "accessible": 6,
-      "instability": 0,
-      "not_verified": 0,
-      "critical": 0,
-      "attention": 1,
-      "normal": 5
-    },
     {
       "checked_at": "2026-11-12T10:56:03Z",
       "duration_ms": 35779,
@@ -1498,6 +1488,16 @@
     {
       "checked_at": "2026-12-07T22:37:46Z",
       "duration_ms": 40510,
+      "accessible": 6,
+      "instability": 0,
+      "not_verified": 0,
+      "critical": 0,
+      "attention": 1,
+      "normal": 5
+    },
+    {
+      "checked_at": "2026-12-08T21:13:14Z",
+      "duration_ms": 42063,
       "accessible": 6,
       "instability": 0,
       "not_verified": 0,
