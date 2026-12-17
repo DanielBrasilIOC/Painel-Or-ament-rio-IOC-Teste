@@ -1,17 +1,17 @@
 {
   "environment": "TESTE",
-  "checked_at": "2026-12-17T20:23:52Z",
+  "checked_at": "2026-12-17T23:46:52Z",
   "collector": "monitorar_sistemas.py",
   "monitoring_version": "2.1",
   "scheduler_status": "EXECUCAO_AGENDADA_CONFIRMADA",
   "frequency_target_seconds": 1800,
   "schedule_target": "A cada 30 minutos, de segunda a sexta-feira (cron UTC 09:00–22:30; aproximadamente 06:00–19:30 em Brasília)",
-  "last_run_duration_ms": 1077162,
+  "last_run_duration_ms": 36629,
   "disclaimer": "Verifica DNS, TLS, HTTP, conteúdo básico, latência, páginas públicas de entrada e comunicados públicos. Não envia credenciais, não autentica e não executa transações. HTTP 200 ou tela de login acessível não comprovam funcionamento interno.",
   "notices_source": {
     "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados",
-    "http_status": null,
-    "status": "NAO_VERIFICADO"
+    "http_status": 200,
+    "status": "ACESSIVEL"
   },
   "systems": [
     {
@@ -25,14 +25,14 @@
         "siafi",
         "tesouro"
       ],
-      "http_status": null,
-      "latency_ms": 10011,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
+      "http_status": 200,
+      "latency_ms": 796,
+      "latency_status": "NORMAL",
+      "final_url": "https://siafi.tesouro.gov.br/",
+      "content_type": "text/html",
       "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "content_status": "CONTEUDO_LIMITADO",
+      "body_bytes_checked": 79,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -40,39 +40,37 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "TimeoutError"
+        "status": "VALIDO",
+        "days_remaining": 113,
+        "expires_at": "2027-04-10T13:28:25Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
-        "status": "ATENCAO",
+        "status": "NORMAL",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Verificações externas dentro dos limites definidos."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
-        "since": "2026-12-17T15:40:41Z",
-        "duration_seconds": 16991
+        "since": null,
+        "duration_seconds": 0
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 10011,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 994,
+        "latency_status": "NORMAL",
         "url": "https://siafi.tesouro.gov.br/senha/public/pages/security/login.jsf",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
         "status": "FONTE_OFICIAL_INFORMATIVA_SEM_FEED_DE_AVISOS",
         "source_url": "https://www.gov.br/tesouronacional/pt-br/siafi/consultas-e-servicos/calendario-disponibilidade-siafi",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
         "notices": [],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
@@ -92,14 +90,14 @@
         "contratos",
         "compras"
       ],
-      "http_status": null,
-      "latency_ms": 10415,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
-      "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "http_status": 200,
+      "latency_ms": 4362,
+      "latency_status": "LENTA",
+      "final_url": "https://contratos.comprasnet.gov.br/login",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Entrar :: Contratos.gov.br",
+      "content_status": "CONTEUDO_PRESENTE",
+      "body_bytes_checked": 750000,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -107,40 +105,71 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "TimeoutError"
+        "status": "VALIDO",
+        "days_remaining": 44,
+        "expires_at": "2027-01-31T05:11:13Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
         "status": "ATENCAO",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Tempo de resposta acima do limite de referência."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
         "since": "2026-10-31T14:20:20Z",
-        "duration_seconds": 4082612
+        "duration_seconds": 4094792
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 10415,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 4362,
+        "latency_status": "LENTA",
         "url": "https://contratos.comprasnet.gov.br/login",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
-        "status": "SEM_AVISO_IDENTIFICADO_NA_FONTE",
+        "status": "AVISO_PUBLICO_IDENTIFICADO",
         "source_url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
-        "notices": [],
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
+        "notices": [
+          {
+            "title": "Nº 56/26 - Atualização sobre a manutenção do sistema Contratos.gov.br",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-56-26-atualizacao-sobre-a-manutencao-do-sistema-contratos-gov.br"
+          },
+          {
+            "title": "Nº 55/26 - Manutenção do Contratos.gov.br é prorrogada até terça-feira (24/11)",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-55-26-manutencao-do-contratos-gov-br-e-prorrogada-ate-terca-feira-24-11"
+          },
+          {
+            "title": "- Manutenção programada no Contratos.gov.br",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-54-26-manutencao-programada-no-contratos-gov.br"
+          },
+          {
+            "title": "Nº 52/26 - Instabilidade nos sistemas Compras.gov.br e Contratos.gov.br em 16/11/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-52-26-instabilidade-nos-sistemas-compras-gov-br-e-contratos-gov-br-em-16-11-2026"
+          },
+          {
+            "title": "Nº 48/26 - Manutenção dos módulos de transparência do sistema Contratos.gov.br",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-48-26-manutencao-dos-modulos-de-transparencia-do-sistema-contratos-gov.br"
+          },
+          {
+            "title": "Nº 45/26 - Manutenção programada no sistema Contratos.gov.br entre os dias 26 e 27 de outubro",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/comunicados_2026/no-45-26-manutencao-programada-no-sistema-contratos-gov-br-entre-os-dias-26-e-27-de-outubro"
+          },
+          {
+            "title": "Nº 44/26 - Manutenção programada no sistema Contratos.gov.br entre os dias 23 e 26 de outubro",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/comunicados_2026/44-26-manutencao-programada-no-sistema-contratos-gov-br-entre-os-dias-23-e-26-de-outubro"
+          },
+          {
+            "title": "Nº 30/26 - Indisponibilidade programada dos sistemas Compras.gov.br, Sicaf, Contratos.gov.br, SCDP, Siads, PNCP e Contrata+Brasil entre 25 e 27 de julho",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-30-26-indisponibilidade-programada-dos-sistemas-compras-gov-br-sicaf-contratos-gov-br-scdp-siads-pncp-e-contrata-brasil-entre-25-e-27-de-julho"
+          }
+        ],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
       "functional": {
@@ -159,14 +188,14 @@
         "compras",
         "governo federal"
       ],
-      "http_status": null,
-      "latency_ms": 10011,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
-      "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "http_status": 200,
+      "latency_ms": 1096,
+      "latency_status": "NORMAL",
+      "final_url": "https://www.gov.br/compras/pt-br",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Compras.gov.br - O maior site de compras públicas do Brasil — Portal de Compras do Governo Federal",
+      "content_status": "CONTEUDO_PRESENTE",
+      "body_bytes_checked": 255744,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -175,40 +204,71 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "OSError"
+        "status": "VALIDO",
+        "days_remaining": 30,
+        "expires_at": "2027-01-17T13:46:23Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
-        "status": "ATENCAO",
+        "status": "NORMAL",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Verificações externas dentro dos limites definidos."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
-        "since": "2026-12-17T15:40:41Z",
-        "duration_seconds": 16991
+        "since": null,
+        "duration_seconds": 0
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 10011,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 974,
+        "latency_status": "NORMAL",
         "url": "https://comprasnet.gov.br/seguro/loginPortalEstrangeiro.asp",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
-        "status": "SEM_AVISO_IDENTIFICADO_NA_FONTE",
+        "status": "AVISO_PUBLICO_IDENTIFICADO",
         "source_url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
-        "notices": [],
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
+        "notices": [
+          {
+            "title": "Nº 59/26 - Instabilidade no Sistema Compras.gov.br em 10/12/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-59-26-instabilidade-no-sistema-compras-gov-br-em-10-12-2026"
+          },
+          {
+            "title": "Nº 58/26 - Instabilidade no Sistema Compras.gov.br em 7/12/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-58-26-instabilidade-no-sistema-compras-gov-br-em-7-12-2026"
+          },
+          {
+            "title": "Nº 52/26 - Instabilidade nos sistemas Compras.gov.br e Contratos.gov.br em 16/11/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-52-26-instabilidade-nos-sistemas-compras-gov-br-e-contratos-gov-br-em-16-11-2026"
+          },
+          {
+            "title": "Nº 46/26 - Instabilidade no Sistema Compras.gov.br em 3/11/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-46-26-instabilidade-no-sistema-compras-gov-br-em-3-11-2026"
+          },
+          {
+            "title": "Nº 42/26 - Instabilidade no Sistema Compras.gov.br em 28/09/2026",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-42-26-instabilidade-no-sistema-compras-gov-br-em-28-09-2026"
+          },
+          {
+            "title": "Nº 35/26 - Indisponibilidade programada no ambiente de produção do Compras.gov.br",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-35-26-indisponibilidade-programada-no-ambiente-de-producao-do-compras-gov.br"
+          },
+          {
+            "title": "Nº 30/26 - Indisponibilidade programada dos sistemas Compras.gov.br, Sicaf, Contratos.gov.br, SCDP, Siads, PNCP e Contrata+Brasil entre 25 e 27 de julho",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-30-26-indisponibilidade-programada-dos-sistemas-compras-gov-br-sicaf-contratos-gov-br-scdp-siads-pncp-e-contrata-brasil-entre-25-e-27-de-julho"
+          },
+          {
+            "title": "Nº 27/26 - Instabilidade no Sistema Compras.gov.br em 13/7/26",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-27-26-instabilidade-no-sistema-compras-gov-br-em-13-7-26"
+          }
+        ],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
       "functional": {
@@ -227,14 +287,14 @@
         "sicaf",
         "fornecedores"
       ],
-      "http_status": null,
-      "latency_ms": 10011,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
-      "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "http_status": 200,
+      "latency_ms": 974,
+      "latency_status": "NORMAL",
+      "final_url": "https://www.gov.br/compras/pt-br/sistemas/conheca-o-compras/sicaf-digital",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "SICAF Digital — Portal de Compras do Governo Federal",
+      "content_status": "CONTEUDO_PRESENTE",
+      "body_bytes_checked": 199197,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -243,40 +303,63 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "OSError"
+        "status": "VALIDO",
+        "days_remaining": 30,
+        "expires_at": "2027-01-17T13:46:23Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
-        "status": "ATENCAO",
+        "status": "NORMAL",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Verificações externas dentro dos limites definidos."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
-        "since": "2026-12-17T15:40:41Z",
-        "duration_seconds": 16991
+        "since": null,
+        "duration_seconds": 0
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 10011,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 943,
+        "latency_status": "NORMAL",
         "url": "https://www3.comprasnet.gov.br/",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
-        "status": "SEM_AVISO_IDENTIFICADO_NA_FONTE",
+        "status": "AVISO_PUBLICO_IDENTIFICADO",
         "source_url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
-        "notices": [],
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
+        "notices": [
+          {
+            "title": "Nº 32/26 - Falha no Sicaf referente a verificação do quadro societário",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/32-26-falha-no-sicaf-referente-a-verificacao-do-quadro-societario"
+          },
+          {
+            "title": "Nº 30/26 - Indisponibilidade programada dos sistemas Compras.gov.br, Sicaf, Contratos.gov.br, SCDP, Siads, PNCP e Contrata+Brasil entre 25 e 27 de julho",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-30-26-indisponibilidade-programada-dos-sistemas-compras-gov-br-sicaf-contratos-gov-br-scdp-siads-pncp-e-contrata-brasil-entre-25-e-27-de-julho"
+          },
+          {
+            "title": "Nº 20/26 - Instabilidade no Sistema de Cadastro de Fornecedores - Sicaf",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/n-o-20-26-instabilidade-no-sistema-de-cadastro-de-fornecedores-sicaf"
+          },
+          {
+            "title": "Nº 16/26 – Indisponibilidade programada no Compras.gov.br para implantação do CNPJ alfanumérico no Sicaf",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2026/no-16-26-indisponibilidade-programada-no-compras-gov-br-para-implantacao-do-cnpj-alfanumerico-no-sicaf"
+          },
+          {
+            "title": "Nº 33/25 - Instabilidade na integração entre Sicaf e FGTS",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2025/n-o-33-25-instabilidade-na-integracao-entre-sicaf-e-fgts"
+          },
+          {
+            "title": "Nº 26/25 - Instabilidade no Sistema de Cadastro de Fornecedores (Sicaf)",
+            "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2025/n-o-26-25-instabilidade-no-sistema-de-cadastro-de-fornecedores-sicaf"
+          }
+        ],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
       "functional": {
@@ -295,14 +378,14 @@
         "gov.br",
         "governo"
       ],
-      "http_status": null,
-      "latency_ms": 10011,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
-      "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "http_status": 200,
+      "latency_ms": 1469,
+      "latency_status": "NORMAL",
+      "final_url": "https://www.gov.br/pt-br",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "GOV.BR",
+      "content_status": "CONTEUDO_PRESENTE",
+      "body_bytes_checked": 139768,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -311,39 +394,37 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "OSError"
+        "status": "VALIDO",
+        "days_remaining": 30,
+        "expires_at": "2027-01-17T13:46:23Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
-        "status": "ATENCAO",
+        "status": "NORMAL",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Verificações externas dentro dos limites definidos."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
-        "since": "2026-12-17T15:40:41Z",
-        "duration_seconds": 16991
+        "since": null,
+        "duration_seconds": 0
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 10226,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 3162,
+        "latency_status": "LENTA",
         "url": "https://sso.acesso.gov.br/login",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
         "status": "FONTE_OFICIAL_INFORMATIVA_SEM_FEED_DE_AVISOS",
         "source_url": "https://www.gov.br/pt-br",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
         "notices": [],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
@@ -363,14 +444,14 @@
         "cadin",
         "pgfn"
       ],
-      "http_status": null,
-      "latency_ms": 200410,
-      "latency_status": "NAO_CLASSIFICADA",
-      "final_url": null,
-      "content_type": "",
-      "page_title": "",
-      "content_status": "NAO_AVALIADO",
-      "body_bytes_checked": 0,
+      "http_status": 200,
+      "latency_ms": 724,
+      "latency_status": "NORMAL",
+      "final_url": "https://cadin.pgfn.gov.br/#/home",
+      "content_type": "text/html",
+      "page_title": "CADIN",
+      "content_status": "CONTEUDO_PRESENTE",
+      "body_bytes_checked": 61912,
       "dns": {
         "status": "RESOLVIDO",
         "addresses": [
@@ -383,39 +464,37 @@
         ]
       },
       "tls": {
-        "status": "NAO_VERIFICADO",
-        "detail": "TimeoutError"
+        "status": "VALIDO",
+        "days_remaining": 70,
+        "expires_at": "2027-02-26T21:04:01Z"
       },
-      "status": "NAO_VERIFICADO",
-      "detail": "Falha de conexão (URLError); pode ser transitória ou bloqueio de rede.",
+      "status": "ACESSIVEL",
+      "detail": "Resposta HTTP recebida; verificação não comprova operação autenticada.",
       "condition": {
-        "status": "ATENCAO",
+        "status": "NORMAL",
         "reasons": [
-          "Não foi possível concluir a verificação HTTP.",
-          "Validade do certificado TLS não pôde ser confirmada.",
-          "Página pública de entrada não respondeu normalmente.",
-          "Página oficial de referência/comunicados indisponível."
+          "Verificações externas dentro dos limites definidos."
         ],
         "detail": "Classificação baseada somente em sinais públicos; não representa confirmação de funcionamento interno.",
-        "since": "2026-12-17T15:40:41Z",
-        "duration_seconds": 16991
+        "since": null,
+        "duration_seconds": 0
       },
-      "checked_at": "2026-12-17T20:23:52Z",
+      "checked_at": "2026-12-17T23:46:52Z",
       "failure_streak": 0,
       "alert_state": "SEM_ALERTA",
       "authentication": {
-        "status": "ENTRADA_PUBLICA_COM_FALHA",
-        "http_status": null,
-        "latency_ms": 200990,
-        "latency_status": "NAO_CLASSIFICADA",
+        "status": "ENTRADA_PUBLICA_ACESSIVEL",
+        "http_status": 200,
+        "latency_ms": 699,
+        "latency_status": "NORMAL",
         "url": "https://cadin.pgfn.gov.br/",
         "detail": "A página pública de entrada respondeu sem envio de credenciais. Login, MFA, perfil, sessão e autorização não foram testados."
       },
       "operational": {
         "status": "FONTE_OFICIAL_INFORMATIVA_SEM_FEED_DE_AVISOS",
         "source_url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-sobre-o-cadin-pgfn",
-        "http_status": null,
-        "source_page_status": "NAO_ACESSIVEL",
+        "http_status": 200,
+        "source_page_status": "ACESSIVEL",
         "notices": [],
         "detail": "Para Compras, Contratos e SICAF, títulos de comunicados públicos são identificados por palavras-chave; o aviso pode ser histórico e sua vigência/impacto devem ser confirmados no comunicado. Para os demais sistemas, a referência oficial consultada não é um feed de incidentes. Ausência de aviso não prova ausência de manutenção."
       },
@@ -426,16 +505,6 @@
     }
   ],
   "history": [
-    {
-      "checked_at": "2026-11-12T21:40:58Z",
-      "duration_ms": 41315,
-      "accessible": 6,
-      "instability": 0,
-      "not_verified": 0,
-      "critical": 0,
-      "attention": 1,
-      "normal": 5
-    },
     {
       "checked_at": "2026-11-12T22:40:35Z",
       "duration_ms": 45162,
@@ -1425,6 +1494,16 @@
       "critical": 0,
       "attention": 6,
       "normal": 0
+    },
+    {
+      "checked_at": "2026-12-17T23:46:52Z",
+      "duration_ms": 36629,
+      "accessible": 6,
+      "instability": 0,
+      "not_verified": 0,
+      "critical": 0,
+      "attention": 1,
+      "normal": 5
     }
   ],
   "alerts": [
@@ -2022,6 +2101,41 @@
       "system": "CADIN",
       "type": "CONDICAO_DE_ATENCAO",
       "message": "CADIN: atencao — Não foi possível concluir a verificação HTTP.; Validade do certificado TLS não pôde ser confirmada.; Página pública de entrada não respondeu normalmente.; Página oficial de referência/comunicados indisponível."
+    },
+    {
+      "created_at": "2026-12-17T23:46:52Z",
+      "system": "SIAFI",
+      "type": "CONDICAO_NORMALIZADA",
+      "duration_seconds": 29171,
+      "message": "SIAFI: verificações externas normalizadas após 486 min."
+    },
+    {
+      "created_at": "2026-12-17T23:46:52Z",
+      "system": "Compras.gov.br",
+      "type": "CONDICAO_NORMALIZADA",
+      "duration_seconds": 29171,
+      "message": "Compras.gov.br: verificações externas normalizadas após 486 min."
+    },
+    {
+      "created_at": "2026-12-17T23:46:52Z",
+      "system": "SICAF",
+      "type": "CONDICAO_NORMALIZADA",
+      "duration_seconds": 29171,
+      "message": "SICAF: verificações externas normalizadas após 486 min."
+    },
+    {
+      "created_at": "2026-12-17T23:46:52Z",
+      "system": "gov.br",
+      "type": "CONDICAO_NORMALIZADA",
+      "duration_seconds": 29171,
+      "message": "gov.br: verificações externas normalizadas após 486 min."
+    },
+    {
+      "created_at": "2026-12-17T23:46:52Z",
+      "system": "CADIN",
+      "type": "CONDICAO_NORMALIZADA",
+      "duration_seconds": 29171,
+      "message": "CADIN: verificações externas normalizadas após 486 min."
     }
   ],
   "classification_legend": {
